@@ -1,3 +1,4 @@
+build:nix
 build:
   settings:
     board_root: .
